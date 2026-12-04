@@ -1,0 +1,98 @@
+{
+  "schema": "cain42.ksr24.publication-manifest.v1",
+  "study": "KSR-24-TRINITY-UNBOUNDED-SYNTHESIS-RSI",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "published_at": "2026-12-02T15:52:58Z",
+  "bundle_name": "ksr24-unbounded-synthesis-rsi-2026-12-02",
+  "omega_seal": "OMEGA-000001647",
+  "omega_verdict": "ALLOWED",
+  "merkle_root": "4c2f6ca096a295a4eab473d5861d2a42f1feb6ae813645b565f01ab34433bedf",
+  "pdf_sha256": "218f081155159e69f65c22d20d8014805e935fd766ac029bb1af4b64d95c67c4",
+  "offline_verifier": "12/12",
+  "tamper_suite": "12/12",
+  "hf_files_pushed": 13,
+  "hf_error": null,
+  "web_all_verified": false,
+  "hf_verified": true,
+  "endpoints": [
+    {
+      "url": "https://cainstudio.online/",
+      "http_status": 0,
+      "verified": false,
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://cainstudio.online/paper.html",
+      "http_status": 0,
+      "verified": false,
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://cainstudio.online/ksr24.html",
+      "http_status": 0,
+      "verified": false,
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://cainstudio.online/ksr24-snapshot.json",
+      "http_status": 0,
+      "verified": false,
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://cainstudio.online/verify-ksr24.html",
+      "http_status": 0,
+      "verified": false,
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://mcpgate.online/",
+      "http_status": 0,
+      "verified": false,
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://mcpgate.online/paper.html",
+      "http_status": 0,
+      "verified": false,
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://mcpgate.online/ksr24.html",
+      "http_status": 0,
+      "verified": false,
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://clawx.click/",
+      "http_status": 200,
+      "verified": true,
+      "bytes": 134424
+    },
+    {
+      "url": "https://clawx.click/paper.html",
+      "http_status": 200,
+      "verified": true,
+      "bytes": 85400
+    },
+    {
+      "url": "https://clawx.click/ksr24.html",
+      "http_status": 200,
+      "verified": true,
+      "bytes": 27776
+    },
+    {
+      "url": "https://clawx.click/evidence/ksr24-unbounded-synthesis-rsi-2026-12-02/MERKLE_ROOT.txt",
+      "http_status": 200,
+      "verified": true,
+      "bytes": 65
+    },
+    {
+      "url": "https://huggingface.co/spaces/vicentenoriega/CAIN-42",
+      "http_status": 200,
+      "verified": true,
+      "bytes": 32130
+    }
+  ]
+}
